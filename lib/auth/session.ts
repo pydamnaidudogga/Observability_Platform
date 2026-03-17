@@ -31,7 +31,7 @@ export async function requireActiveOrgId() {
   if (!hasActive) {
     redirect("/org-select");
   }
-  const active = memberships.find((m: any) => m.org_id === activeOrgId)!;
+  const active:any = memberships.find((m: any) => m.org_id === activeOrgId)!;
   return { orgId: active.org_id, org: active.organizations, role: active.role };
 }
 

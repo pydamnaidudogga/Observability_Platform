@@ -33,7 +33,7 @@ export default async function MembersPage({
     <main>
       <h1 className="text-3xl font-semibold">Members</h1>
       <p className="mt-2 text-slate-400">
-        Manage access for <span className="text-white">{org[0].name}</span>.
+        Manage access for <span className="text-white">{org && org.name}</span>.
       </p>
       <Nav />
 
